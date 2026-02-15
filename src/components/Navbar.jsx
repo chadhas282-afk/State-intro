@@ -6,6 +6,13 @@ const Navbar = ({color}) => {
   
     
   }, [color])
+   useEffect(() => {
+    alert("welcome to my page")
+  
+    return () => {
+      alert("component unmounter")
+    }
+  }, [])
   
   return (
     <div>
