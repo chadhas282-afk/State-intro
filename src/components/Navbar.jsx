@@ -2,12 +2,10 @@ import React, {useEffect} from 'react';
 
 const Navbar = ({color}) => {
   useEffect(() => {
-    first
+    alert("color was changed")
   
-    return () => {
-      second
-    }
-  }, [third])
+    
+  }, [color])
   
   return (
     <div>
