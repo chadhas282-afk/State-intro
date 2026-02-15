@@ -13,7 +13,7 @@ function App() {
   alert("Welcome to my page")
   }, [])
   useEffect(() => {
-  alert("Count was changed")
+  alert("Count was updated")
   }, [count])
   
   return (
